@@ -55,31 +55,20 @@ The scheduler:
 
 # 🛠️ Technologies Used
 
-| Technology | Purpose           |
-|------------|-------------------|
-| Java       | Backend Logic     |
-|            |                   |
-| JSP        | Frontend View     |
-|            |                   |
-| Servlet    | Controller  Layer |     
-|            |                   |
-| JDBC       | Database          |
-|            | Connectivity      |
-             |                   |
-| MySQL      | Database          |
-|            |                   |
-| HTML/CSS/  | UI Design         |         
-| JavaScript |                   |
-| Chart.js   |  Dashboard Charts |
-|            |                   |
-| JavaMail   | Email Sending     |               
-|  API       |                   |
-|            |                   |
-| BCrypt     |Password Encryption|
-|            |                   |
-| Apache     | Server            |
-|  Tomcat 9  |                   |
-----------------------------------
+| Technology              | Purpose               |
+|-------------------------|-----------------------|             
+| Java                    | Backend Logic         |
+| JSP                     | Frontend View         |
+| Servlet                 | Controller Layer      |
+| JDBC                    | Database Connectivity |
+| MySQL                   | Database              |
+| HTML/CSS/JavaScript     | UI Design             |
+| Chart.js                | Dashboard Charts      |
+| JavaMail API            | Email Sending         |
+| BCrypt                  | Password Encryption   |
+| Apache Tomcat 9         | Server                |
+
+---
 
 # 📂 Project Architecture
 
@@ -98,11 +87,9 @@ The project follows MVC Architecture:
 ![Home Page](screenshots/HomePage.png)
 
 
-
 ## 👨‍💼 Admin Dashboard
 
 ![Admin Dashboard](screenshots/AdminDashboard.png)
-
 
 
 ## 👨‍🏫 Professor Dashboard
@@ -110,11 +97,9 @@ The project follows MVC Architecture:
 ![Professor Dashboard](screenshots/ProfessorDashboard.png)
 
 
-
 ## 👨‍🎓 Student Dashboard
 
 ![Student Dashboard](screenshots/studDashboard.png)
-
 
 
 ## 🔐 OTP Verification

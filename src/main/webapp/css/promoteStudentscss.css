@@ -1,0 +1,75 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6fb;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.promote-container {
+    width: 400px;
+    margin: 60px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.promote-container:hover {
+    transform: translateY(-3px);
+}
+
+/* Heading */
+.promote-container h2 {
+    color: #6a5acd;
+    margin-bottom: 10px;
+}
+
+/* Warning text */
+.warning {
+    color: #ff4d4d;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Dropdown */
+.promote-container select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.promote-container select:focus {
+    border-color: #6a5acd;
+    outline: none;
+}
+
+/* Button */
+.promote-container button {
+    width: 100%;
+    padding: 10px;
+    background: #6a5acd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.promote-container button:hover {
+    background: #5941c9;
+    transform: scale(1.02);
+}
+
+/* Success message */
+.success-msg {
+    margin-top: 15px;
+    color: green;
+    font-weight: 500;
+}

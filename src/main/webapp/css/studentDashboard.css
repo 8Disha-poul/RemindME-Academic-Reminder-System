@@ -1,0 +1,51 @@
+@charset "UTF-8";
+body {
+    font-family: 'Segoe UI';
+    background: #f4f6fb;
+}
+
+.heading {
+    text-align: center;
+    color: #6a5acd;
+    margin-top: 20px;
+}
+
+.task-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.task-card {
+    width: 250px;
+    padding: 15px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.task-card:hover {
+    transform: translateY(-5px);
+}
+
+/* STATUS COLORS */
+
+.pending {
+    border-left: 6px solid orange;
+}
+
+.completed {
+    border-left: 6px solid green;
+}
+
+.missed {
+    border-left: 6px solid red;
+}
+
+.status {
+    margin-top: 10px;
+    font-weight: bold;
+}

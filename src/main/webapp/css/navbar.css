@@ -1,0 +1,41 @@
+@charset "UTF-8";
+.navbar {
+    background: linear-gradient(to right, #6a5acd, #7b68ee);
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links a {
+    background-color: #6a5acd;
+    margin-left: 15px;
+    text-decoration: none;
+    border: 2px solid white;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+
+    border-radius: 8px;
+    padding: 8px 16px;
+
+    display: inline-block;
+}
+
+.nav-links a:hover {
+    background-color: white;
+    color: #6a5acd;
+    transition: 0.3s;
+}
+
+/* LOGIN BOX */
+.login-container {
+    width: 350px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,9 @@
+src/util/email.properties
+src/util/db.properties
+bin/
+build/
+.settings/
+.classpath
+.project
+Servers/
+*.class
